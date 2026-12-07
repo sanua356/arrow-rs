@@ -109,3 +109,7 @@ pub const ALIGNMENT: usize = 1 << 6;
 /// Cache and allocation multiple alignment size
 #[cfg(target_arch = "loongarch64")]
 pub const ALIGNMENT: usize = 1 << 6;
+
+/// Cache and allocation multiple alignment size
+#[cfg(target_arch = "e2k")]
+pub const ALIGNMENT: usize = 1 << 6;
